@@ -1,0 +1,183 @@
+/* ===========================================================================
+   DA II Capstone — Bvndle palette overrides
+   bv_purple = #1A0F2E  (deep purple, primary)
+   bv_pink   = #EE3D8B  (accent)
+   bv_grey   = #6E6E6E  (secondary text)
+   =========================================================================== */
+
+/* ---- Title block banner ----
+   The banner background is full viewport-width (this is what gives the
+   "card" look). The pink divider line, however, is constrained to the
+   content column and centred via a positioned pseudo-element, so it does
+   not bleed into the dark side margins.                                       */
+.quarto-title-block {
+  border-bottom: none;
+  position: relative;
+  margin-bottom: 1rem;
+  padding-bottom: 1.4rem;
+}
+.quarto-title-block::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(75%, 2700px);
+  height: 4px;
+  background-color: #EE3D8B;
+}
+
+/* Keep the title text inside a centred, capped-width column so it
+   matches the pink divider below and never reaches the banner edges. */
+header#title-block-header .quarto-title,
+header#title-block-header h1.title {
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Trim the default vertical gap between banner and the content/TOC */
+main.content,
+.page-columns > .content {
+  padding-top: 0.5rem;
+}
+
+/* ---- Body text — justified with 1.5 line spacing ---- */
+body {
+  line-height: 1.6;
+}
+
+.quarto-document-content p,
+.quarto-document-content li,
+main p,
+main li {
+  text-align: justify;
+  line-height: 1.6;
+}
+
+/* Don't justify short utility text */
+.callout-title,
+caption,
+figcaption,
+.quarto-title-meta,
+.quarto-title-meta-heading,
+.quarto-title-meta-contents {
+  text-align: left;
+}
+
+/* ---- Section headings ---- */
+/* H1 — purple text with a pink left bar */
+h1:not(.title) {
+  color: #1A0F2E;
+  border-left: 5px solid #EE3D8B;
+  padding-left: 0.7rem;
+  margin-top: 2rem;
+}
+
+/* H2 — purple */
+h2 {
+  color: #1A0F2E;
+}
+
+/* H3 — slightly muted purple */
+h3 {
+  color: #2C1D4A;
+}
+
+/* ---- Links ---- */
+a {
+  color: #EE3D8B;
+}
+a:hover {
+  color: #1A0F2E;
+  text-decoration: underline;
+}
+
+/* ---- Inline code (`like_this`) ---- */
+code:not(.sourceCode) {
+  color: #1A0F2E;
+  background-color: rgba(238, 61, 139, 0.08);
+  padding: 0.1rem 0.35rem;
+  border-radius: 3px;
+}
+
+/* ---- Tables ---- */
+table {
+  border-collapse: collapse;
+  margin: 1rem 0;
+  width: 100%;
+}
+
+/* Header row — Bvndle purple background, pink underline */
+table thead {
+  background-color: #1A0F2E;
+  border-bottom: 3px solid #EE3D8B;
+}
+table thead th {
+  color: #FFFFFF !important;
+  padding: 0.6rem 0.8rem;
+  font-weight: 600;
+  text-align: left;
+  border: none;
+}
+
+/* Body — zebra stripe in a very light pink, hover deepens */
+table tbody td {
+  padding: 0.5rem 0.8rem;
+  border-bottom: 1px solid #EEE;
+  vertical-align: top;
+}
+table tbody tr:nth-child(even) {
+  background-color: rgba(238, 61, 139, 0.04);
+}
+table tbody tr:hover {
+  background-color: rgba(238, 61, 139, 0.12);
+}
+
+/* Bottom of the whole table — thin pink line */
+table tbody tr:last-child td {
+  border-bottom: 2px solid #EE3D8B;
+}
+
+/* Table captions */
+caption,
+.gt_caption,
+.quarto-figure-caption,
+figcaption {
+  color: #1A0F2E;
+  font-weight: 500;
+  caption-side: top;
+  padding: 0.4rem 0;
+}
+
+/* ---- gtsummary tables (used in §4 Table 1) ---- */
+/* gtsummary wraps its tables in .gt_table — apply the same look. */
+.gt_table {
+  border-collapse: collapse !important;
+}
+.gt_col_headings,
+.gt_column_spanner_outer,
+.gt_heading {
+  background-color: #1A0F2E !important;
+  color: #FFFFFF !important;
+}
+.gt_col_heading,
+.gt_columns_spanner_outer {
+  color: #FFFFFF !important;
+  border-bottom: 3px solid #EE3D8B !important;
+}
+
+/* ---- TOC active item ---- */
+nav#TOC a.active,
+.sidebar-navigation a.active {
+  color: #EE3D8B !important;
+  font-weight: 600;
+}
+
+/* ---- Callouts — note callouts get a pink title and left bar ---- */
+.callout-note .callout-title {
+  color: #EE3D8B;
+}
+.callout-note {
+  border-left-color: #EE3D8B !important;
+}

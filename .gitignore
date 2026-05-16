@@ -1,0 +1,50 @@
+# =============================================================
+#  DA II Capstone — .gitignore
+#  The repo is PUBLIC. Anything commercially sensitive stays out.
+# =============================================================
+
+# Raw Bvndle data — never commit
+data/raw/
+*.xlsx
+*.xls
+
+# Defensive catches for any stray raw CSV that ends up at the project root
+# (RStudio held a lock on one of these earlier in the project)
+/user_coins_details.csv
+/user_coins_dets_2.csv
+/user_details_2.csv
+/user_details.csv
+
+# Cleaned analysis frame — excluded from the public repo for
+# commercial-sensitivity reasons (Bvndle data-sharing terms).
+# The full rendered analysis is on RPubs; the file is available
+# on request via the author. See README for details.
+data/clean/*.csv
+
+# RStudio session files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# RStudio Connect / RPubs publishing metadata (contains account info)
+rsconnect/
+
+# Personal viva voce preparation notes — never commit
+02-viva-voce-cheat-sheet.md
+
+# Sed / editor backup files
+*.bak
+~$*
+
+# Quarto intermediate build artefacts (we DO commit the final HTML)
+*_files/
+*_cache/
+.quarto/
+
+# Local output folder
+output/
+
+# OS
+.DS_Store
+Thumbs.db

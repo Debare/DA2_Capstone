@@ -5,7 +5,8 @@
 **Case Study chosen:** CS1 — Exploratory & Inferential Analytics
 **Data source:** Bvndle Loyalty Limited (VFD Group portfolio company), user-level extract
 **Tooling:** R only, Quarto in RStudio, rendered to self-contained HTML
-**Published artefact:** https://rpubs.com/Shakor_/bvndle-habit-loop
+**Published artefact (RPubs):** https://rpubs.com/Shakor_/bvndle-habit-loop
+**Source code (this repo):** https://github.com/Debare/DA2_Capstone
 
 ## Important — data exclusion notice
 
@@ -16,14 +17,14 @@ This repository is therefore public for source-code review and academic-integrit
 - `data/raw/user_details_2.csv`, `data/raw/user_coins_dets_2.csv` — gitignored
 - `data/clean/bvndle_users_anon.csv` — gitignored
 
-What is included in this repo: every line of source code (`DA2-Capstone.qmd`, `R/00-clean.R`, `styles.css`), the fully rendered HTML artefact (`DA2-Capstone.html` — every figure, table, and coefficient is visible there), all narrative documentation (briefs, viva sheet), and this README.
+What is included in this repo: every line of source code (`DA2-Capstone.qmd`, `R/00-clean.R`, `styles.css`), the fully rendered HTML artefact (`DA2-Capstone.html` — every figure, table, and coefficient is visible there), the data request brief, the assessment brief, and this README.
 
 For methodology review without the data, **read the rendered analysis at the RPubs URL above**. For an audit-level reproduction from raw data, the cleaned CSV is available on request to the author (`murainashakiru@gmail.com`), subject to Bvndle's data-sharing terms. Section 3.6 of the submission document records the data-sharing arrangement in full.
 
 ## Folder layout
 
 ```
-Exam/
+DA2_Capstone/
 ├── DA2-Capstone.Rproj            ← open in RStudio
 ├── DA2-Capstone.qmd              ← the submission source document
 ├── DA2-Capstone.html             ← the rendered artefact
@@ -31,14 +32,11 @@ Exam/
 ├── R/
 │   └── 00-clean.R                ← canonical raw → clean pipeline
 ├── 01-data-request-brief.md      ← brief delivered to Bvndle's data team
-├── Bvndle_Data_Request_Brief.docx/.pdf  ← formatted versions of the brief
-├── 02-viva-voce-cheat-sheet.md   ← defence preparation notes
-├── DA2_Tutorial_Guide.pdf        ← Prof Adi's tutorial
-├── RPubs - MMBA-8-DA-II.pdf      ← assessment brief
-├── data/
-│   ├── raw/                      ← (gitignored — see exclusion notice)
-│   └── clean/                    ← (gitignored — see exclusion notice)
-└── output/                       ← (gitignored — local renders)
+├── RPubs - MMBA-8-DA-II.pdf      ← assessment brief (Prof Bongo Adi)
+├── README.md                     ← this file
+├── .gitignore
+├── .gitattributes
+└── data/                         ← (gitignored — see exclusion notice)
 ```
 
 ## How to open the project
@@ -74,5 +72,5 @@ install.packages(c(
 - [x] AI Usage Statement
 - [x] Rendered to self-contained HTML
 - [x] Published to RPubs: https://rpubs.com/Shakor_/bvndle-habit-loop
-- [ ] Pushed to public GitHub: __________________
-- [x] Viva voce cheat sheet prepared (`02-viva-voce-cheat-sheet.md`)
+- [x] Pushed to public GitHub: https://github.com/Debare/DA2_Capstone
+- [x] Viva voce cheat sheet prepared (held privately, off-repo)
